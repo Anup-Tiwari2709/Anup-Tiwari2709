@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Typing SVG Header -->
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&lines=Hi+there!+I'm+Anup+Tiwari+%F0%9F%91%8B;DevOps+Engineer+%7C+Cloud+Engineer;Site+Reliability+Engineer;AWS+%7C+Kubernetes+%7C+Terraform+Expert;Building+Scalable+%26+Resilient+Systems)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&lines=Hi+there!+I'm+Anup+Tiwari+%F0%9F%91%8B;MLOps+Engineer+%7C+DevOps+Engineer;Cloud+Engineer;Site+Reliability+Engineer;AWS+%7C+Kubernetes+%7C+Terraform+Expert;Building+Scalable+%26+Resilient+Systems)](https://git.io/typing-svg)
 
 <br/>
 
@@ -18,10 +18,10 @@
 
 ```yaml
 name: Anup Tiwari
-role: DevOps Engineer | SRE | Cloud Engineer
+role: MLOps Engineer | DevOps Engineer | SRE | Cloud Engineer
 location: Indore, India 🇮🇳
 company: XtraNet Technologies Limited
-experience: 2+ Years in Cloud & DevOps
+experience: 3+ Years in Cloud & DevOps
 
 focus_areas:
   - Infrastructure as Code (Terraform)
@@ -30,6 +30,8 @@ focus_areas:
   - Cloud Architecture (AWS)
   - Observability & Reliability Engineering
   - Cost Optimization & FinOps
+  - MLOps & LLMOps
+  - Agentic AI Applications (LangGraph, LangChain, FastAPI)
 
 certifications:
   - AWS Solutions Architect Associate (SAA-C03) ✅
@@ -37,10 +39,13 @@ certifications:
   - AWS DevOps Professional (In Progress 🔄)
 
 currently_learning:
+  - Model Serving & LLM Inference Optimization (vLLM, KV Caching)
+  - GPU Computing & CUDA
   - Advanced Kubernetes Patterns
   - GitOps with ArgoCD & Flux
-  - eBPF for Observability
+  - eBPF & Cilium
   - Platform Engineering
+  - Confidential Computing & Cloud Security
 ```
 
 ---
@@ -61,6 +66,12 @@ currently_learning:
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Helm](https://img.shields.io/badge/Helm-0F1689?style=for-the-badge&logo=helm&logoColor=white)
 ![Amazon ECS](https://img.shields.io/badge/ECS_Fargate-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
+
+### 🤖 MLOps & AI
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 
 ### 🏗️ Infrastructure as Code
 ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
@@ -99,6 +110,18 @@ currently_learning:
 ---
 
 ## 🏗️ Featured Projects
+
+### 🧭 AI Trip Planner — LLM-Powered Agentic Travel Assistant
+> **Python | LangGraph | LangChain | FastAPI | Streamlit | Groq / OpenAI**
+
+- Built an **agentic AI workflow** in which the LLM calls tools to plan trips from natural-language queries
+- Integrated real-time tools for **weather, place search, currency conversion and expense calculation**
+- Served the agent through a **FastAPI REST API** with a Streamlit front end
+- Made the **LLM provider configurable** (Groq or OpenAI)
+
+[![Repo](https://img.shields.io/badge/View_Repo-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Anup-Tiwari2709)
+
+---
 
 ### 🛒 QualiBytesShop — Production-Grade E-Commerce on AWS EKS
 > **Kubernetes | Terraform | AWS EKS | Prometheus | Grafana | Jenkins | Helm**
@@ -187,7 +210,9 @@ NAMESPACE        NAME                          STATUS
 certifications   cka-exam-prep                 Running ✅
 certifications   aws-devops-professional       Running ✅
 tools            argocd-gitops                 Pending 🔄
-tools            ebpf-observability            Pending 🔄
+tools            ebpf-cilium                   Pending 🔄
+mlops            model-serving-vllm            Pending 🔄
+mlops            gpu-computing-cuda            Pending 🔄
 concepts         platform-engineering          Running ✅
 concepts         chaos-engineering             Running ✅
 ```
@@ -199,7 +224,7 @@ concepts         chaos-engineering             Running ✅
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anupcse2021)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:anuptiwari2709@gmil.com)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:anuptiwari2709@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Anup-Tiwari2709)
 
 </div>
